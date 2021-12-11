@@ -41,3 +41,5 @@ hugo -D
 ```
 
 ### Step6. 将生成的public中的所有文件push到github的‘用户名.github.io’项目中
+
+### Step7. 最后访问 `https://xxxx.github.io` 即可看到页面
