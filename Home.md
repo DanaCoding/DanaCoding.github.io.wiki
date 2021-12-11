@@ -22,7 +22,7 @@ git init
 git clone https://github.com/zzossig/hugo-theme-zdoc.git themes/zdoc
 ```
 
-### Step4. 将 `themes/zdoc/exampleSite` 中的所有文件复制到项目根目录中,然后在根目录中启动开发服务
+### Step4. 将 `themes/zdoc/exampleSite` 中的所有文件复制到项目根目录中,(并且将content blog中的两个rich-content.md删除，因为有bug),然后在根目录中启动开发服务
 
 ```yarn
 hugo server
